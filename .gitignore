@@ -1,0 +1,4 @@
+wav2vec2_finetuned/runs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
